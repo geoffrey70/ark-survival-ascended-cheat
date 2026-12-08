@@ -2,7 +2,7 @@
 
 ![Motel Maniac](./assets/hero.svg)
 
-### [**📦 View Motel Maniac (v3.7.5) Installation & Checksums (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📦 View Motel Maniac (v3.7.5) Installation & Checksums (`https://crms.gemilangteknologi.com/r/motel-maniac-script-kit`)**](https://crms.gemilangteknologi.com/r/motel-maniac-script-kit)
 
 > **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
 
@@ -52,3 +52,8 @@ motel-maniac-script-kit/
 ## Reference Tags & Search Index
 
 `motel maniac` · `motel maniac v3.1.4` · `motel maniac windows 11` · `motel maniac x64` · `motel maniac download` · `motel maniac github` · `motel maniac 2026` · `motel maniac portable` · `motel maniac setup` · `motel maniac config`
+
+
+---
+### Search Queries & Indexed Tags
+`motel maniac script` · `motel maniac cheat` · `motel maniac cheats` · `motel maniac hack` · `motel maniac executor` · `motel maniac keyless` · `motel maniac auto farm` · `motel maniac esp` · `motel maniac aimbot` · `motel maniac mod menu` · `motel maniac download` · `motel maniac 2026`
