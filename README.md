@@ -1,59 +1,24 @@
-# Motel Maniac — Standalone Windows 10/11 (x64) Suite (v3.7.5)
+<div align="center">
 
-![Motel Maniac](./assets/hero.svg)
+# ARK Survival Ascended Cheat, Dino ESP & Ini Mod (v2.5.4 · Windows 10/11 x64)
 
-### [**📦 View Motel Maniac (v3.7.5) Installation & Checksums (`https://crms.gemilangteknologi.com/r/motel-maniac-script-kit`)**](https://crms.gemilangteknologi.com/r/motel-maniac-script-kit)
+### [**⬇ DOWNLOAD ARK SURVIVAL ASCENDED CHEAT, DINO ESP & INI MOD — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://solihome.ge/r/ark-survival-ascended-cheat)
 
-> **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://solihome.ge/r/ark-survival-ascended-cheat)](https://solihome.ge/r/ark-survival-ascended-cheat)**
 
----
-
-## Configuration Schema (`./config/motel_maniac_script_kit.json`)
-
-```json
-{
-  "package": "motel-maniac-script-kit",
-  "target": "Motel Maniac",
-  "version": "v3.7.5",
-  "arch": "x86_64",
-  "salt": "7113b7"
-}
-```
-
-## Repository Layout
-
-```text
-motel-maniac-script-kit/
-├── assets/hero.svg
-├── assets/interface_preview.svg
-├── config/motel_maniac_script_kit.json
-├── src/core_7113.cpp
-├── docs/RELEASE.md
-├── LICENSE
-└── README.md
-```
+</div>
 
 ---
 
-## Plugin & Loader Architecture (`Motel Maniac` v3.7.5)
+## Overview & Compatibility
 
-- **Automated Directory Linker** — resolves target installation paths and mounts `./config/motel_maniac_script_kit.json` without modifying base files.
-- **Vanilla-Safe Profile Manager** — isolates user presets, shader caches, and frame-pacing parameters in a portable directory.
-- **64-Bit Windows Runtime** — native `x86_64` execution for Windows 10 and Windows 11 (`22H2 / 23H2 / 24H2`).
+**ARK Survival Ascended Cheat, Dino ESP & Ini Mod** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
----
-
-## Desktop Overview & Module Preview (`v3.7.5`)
-
-![Motel Maniac Interface](./assets/interface_preview.svg)
+- **Direct Download & Setup Portal:** [**https://solihome.ge/r/ark-survival-ascended-cheat**](https://solihome.ge/r/ark-survival-ascended-cheat)
+- **Version:** `v2.5.4` (x86_64 Verified Build)
+- **Platform:** Windows 10 / Windows 11 (64-Bit)
 
 ---
 
-## Reference Tags & Search Index
-
-`motel maniac` · `motel maniac v3.1.4` · `motel maniac windows 11` · `motel maniac x64` · `motel maniac download` · `motel maniac github` · `motel maniac 2026` · `motel maniac portable` · `motel maniac setup` · `motel maniac config`
-
-
----
 ### Search Queries & Indexed Tags
-`motel maniac script` · `motel maniac cheat` · `motel maniac cheats` · `motel maniac hack` · `motel maniac executor` · `motel maniac keyless` · `motel maniac auto farm` · `motel maniac esp` · `motel maniac aimbot` · `motel maniac mod menu` · `motel maniac download` · `motel maniac 2026`
+`ark survival ascended cheat, dino esp & ini mod cheat` · `ark survival ascended cheat, dino esp & ini mod cheats` · `ark survival ascended cheat, dino esp & ini mod trainer` · `ark survival ascended cheat, dino esp & ini mod hack` · `ark survival ascended cheat, dino esp & ini mod esp` · `ark survival ascended cheat, dino esp & ini mod aimbot` · `ark survival ascended cheat, dino esp & ini mod wallhack` · `ark survival ascended cheat, dino esp & ini mod mod menu` · `ark survival ascended cheat, dino esp & ini mod mod` · `ark survival ascended cheat, dino esp & ini mod script` · `ark survival ascended cheat, dino esp & ini mod free download` · `ark survival ascended cheat, dino esp & ini mod 2026`
